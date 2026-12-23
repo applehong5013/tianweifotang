@@ -24,6 +24,15 @@
       "statusUpdatedAt": "2026-07-28 00:03:43",
       "adminLinkUsedAt": "2026-07-28 00:03:43",
       "adminLinkAction": "approve"
+    },
+    {
+      "machineId": "9108864ABEAB4738A6F242F1094599ACDF0D59965ED84DC4B6F32E803F59D293",
+      "enabled": false,
+      "status": "pending",
+      "computerName": "TOMMY",
+      "appVersion": "1.0.0+cd18b2cd1bf9cc6526a500d3aa7cf5915378620c",
+      "requestedAt": "2026-12-23T01:48:00.930Z",
+      "lastOnline": "2026-12-23 09:48:00"
     }
   ]
 }
