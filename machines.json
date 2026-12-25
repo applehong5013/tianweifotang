@@ -40,12 +40,16 @@
     },
     {
       "machineId": "7326466A70F97402E83E4B8780B754326038CA52B54368C8797ED7A80265EB36",
-      "enabled": false,
-      "status": "pending",
+      "enabled": true,
+      "status": "approved",
       "computerName": "DESKTOP-SI5F5VV",
       "appVersion": "1.0.0+cd18b2cd1bf9cc6526a500d3aa7cf5915378620c",
       "requestedAt": "2026-12-25T14:44:53.784Z",
-      "lastOnline": "2026-12-25 23:08:48"
+      "lastOnline": "2026-12-25 23:08:48",
+      "approvedAt": "2026-12-25 23:18:53",
+      "statusUpdatedAt": "2026-12-25 23:18:53",
+      "adminLinkUsedAt": "2026-12-25 23:18:53",
+      "adminLinkAction": "approve"
     },
     {
       "machineId": "174B63272C4D131AEB2F5D4926001816B04071E552F2F043A72C47CB036EFE53",
