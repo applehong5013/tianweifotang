@@ -49,12 +49,16 @@
     },
     {
       "machineId": "174B63272C4D131AEB2F5D4926001816B04071E552F2F043A72C47CB036EFE53",
-      "enabled": false,
-      "status": "pending",
+      "enabled": true,
+      "status": "approved",
       "computerName": "LENOVO-PC",
       "appVersion": "1.0.0+cd18b2cd1bf9cc6526a500d3aa7cf5915378620c",
       "requestedAt": "2026-12-25T15:03:39.049Z",
-      "lastOnline": "2026-12-25 23:04:27"
+      "lastOnline": "2026-12-25 23:04:27",
+      "approvedAt": "2026-12-25 23:07:36",
+      "statusUpdatedAt": "2026-12-25 23:07:36",
+      "adminLinkUsedAt": "2026-12-25 23:07:36",
+      "adminLinkAction": "approve"
     }
   ]
 }
