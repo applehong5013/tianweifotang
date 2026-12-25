@@ -46,6 +46,15 @@
       "appVersion": "1.0.0+cd18b2cd1bf9cc6526a500d3aa7cf5915378620c",
       "requestedAt": "2026-12-25T14:44:53.784Z",
       "lastOnline": "2026-12-25 22:48:00"
+    },
+    {
+      "machineId": "174B63272C4D131AEB2F5D4926001816B04071E552F2F043A72C47CB036EFE53",
+      "enabled": false,
+      "status": "pending",
+      "computerName": "LENOVO-PC",
+      "appVersion": "1.0.0+cd18b2cd1bf9cc6526a500d3aa7cf5915378620c",
+      "requestedAt": "2026-12-25T15:03:39.049Z",
+      "lastOnline": "2026-12-25 23:03:39"
     }
   ]
 }
